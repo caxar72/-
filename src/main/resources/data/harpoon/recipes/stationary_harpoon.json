@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":[" R "," B ","B B"],"key":{"R":{"item":"minecraft:redstone_torch"},"B":{"item":"minecraft:netherite_block"}},"result":{"id":"harpoon:stationary_harpoon","count":1}}

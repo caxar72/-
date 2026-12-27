@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"harpoon","version":"${version}","name":"Harpoon","description":"Grappling hook and stationary harpoon launcher.","authors":["Harpoon Team"],"environment":"*","entrypoints":{"main":["ru.harpoon.HarpoonMod"]},"depends":{"fabricloader":">=0.18.0","minecraft":"~1.21.11","java":">=21","fabric-api":"*"}}
